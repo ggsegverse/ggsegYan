@@ -1,4 +1,4 @@
-# ggsegYan 1.0.3
+# ggsegYan 2.0.0
 
 * All `yan7_*` and `yan17_*` parcellations are rebuilt with the current
   ggseg.extra pipeline as S7 `ggseg_atlas` objects; `region` now follows the
