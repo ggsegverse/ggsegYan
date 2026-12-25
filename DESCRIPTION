@@ -1,6 +1,6 @@
 Package: ggsegYan
 Title: Yan 2023 Homotopic Atlas for the 'ggseg' Ecosystem
-Version: 1.0.2
+Version: 1.0.3
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -18,7 +18,7 @@ Encoding: UTF-8
 Depends:
     R (>= 4.1)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 Suggests:
     ggseg,
     ggseg3d,
