@@ -1,11 +1,8 @@
-# ggsegYan 1.0.2
+# ggsegYan 2.0.0
 
-- Atlas 2D geometry migrated to the sf-optional `brain_polygons` format
-  (`ggseg.formats` 0.0.3). The atlases now render without `sf` and its
-  GDAL/GEOS/PROJ system libraries, enabling wasm and air-gapped installs.
-  Plots are unchanged.
+* All `yan7_*` and `yan17_*` parcellations are rebuilt with the current
+  ggseg.extra pipeline as S7 `ggseg_atlas` objects; `region` now follows the
+  label/region/display contract and `display` keeps the source spelling. The
+  geometry is also polished (simplified and smoothed), which makes the
+  package markedly smaller. Requires ggseg.formats >= 0.0.4.9073.
 
-# ggsegYan 1.0.0
-
-- Initial release with Yan 2023 homotopic cortical parcellation atlases
-- 7-network and 17-network variants at 100-1000 parcels
