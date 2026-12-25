@@ -71,7 +71,9 @@ for (net_key in names(networks)) {
       skip_existing = FALSE,
       cleanup = FALSE
     ) |>
-      atlas_region_contextual("unknown|Background", "label")
+      atlas_region_contextual("unknown|Background", "label") |>
+      atlas_polish(keep = 0.4, pattern = context_pattern) |>
+      atlas_polish(keep = 0.1, exclude = context_pattern)
 
     all_atlases[[atlas_name]] <- atlas_raw
     print(atlas_raw)
