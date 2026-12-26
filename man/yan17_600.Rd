@@ -12,7 +12,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 \description{
 Brain atlas for the Yan et al. (2023) homotopic cortical parcellation
 with 600 parcels aligned to 17 resting-state networks (Yeo et al., 2011).
-Contains both 2D polygon geometry for \code{\link[ggseg:ggbrain]{ggseg::geom_brain()}} and
+Contains both 2D polygon geometry for \code{\link[ggseg:geom_brain]{ggseg::geom_brain()}} and
 3D vertex indices for \code{\link[ggseg3d:ggseg3d]{ggseg3d::ggseg3d()}}.
 }
 \examples{
@@ -26,47 +26,47 @@ of the human cerebral cortex from resting-state functional connectivity."
 \doi{10.1016/j.neuroimage.2023.120010}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{yan17_100}()},
-\code{\link{yan17_1000}()},
-\code{\link{yan17_200}()},
-\code{\link{yan17_300}()},
-\code{\link{yan17_400}()},
-\code{\link{yan17_500}()},
-\code{\link{yan17_700}()},
-\code{\link{yan17_800}()},
-\code{\link{yan17_900}()},
-\code{\link{yan7_100}()},
-\code{\link{yan7_1000}()},
-\code{\link{yan7_200}()},
-\code{\link{yan7_300}()},
-\code{\link{yan7_400}()},
-\code{\link{yan7_500}()},
-\code{\link{yan7_600}()},
-\code{\link{yan7_700}()},
-\code{\link{yan7_800}()},
-\code{\link{yan7_900}()}
+Other ggseg_atlases:
+\code{\link[=yan17_100]{yan17_100()}},
+\code{\link[=yan17_1000]{yan17_1000()}},
+\code{\link[=yan17_200]{yan17_200()}},
+\code{\link[=yan17_300]{yan17_300()}},
+\code{\link[=yan17_400]{yan17_400()}},
+\code{\link[=yan17_500]{yan17_500()}},
+\code{\link[=yan17_700]{yan17_700()}},
+\code{\link[=yan17_800]{yan17_800()}},
+\code{\link[=yan17_900]{yan17_900()}},
+\code{\link[=yan7_100]{yan7_100()}},
+\code{\link[=yan7_1000]{yan7_1000()}},
+\code{\link[=yan7_200]{yan7_200()}},
+\code{\link[=yan7_300]{yan7_300()}},
+\code{\link[=yan7_400]{yan7_400()}},
+\code{\link[=yan7_500]{yan7_500()}},
+\code{\link[=yan7_600]{yan7_600()}},
+\code{\link[=yan7_700]{yan7_700()}},
+\code{\link[=yan7_800]{yan7_800()}},
+\code{\link[=yan7_900]{yan7_900()}}
 
-Other cortical_atlases: 
-\code{\link{yan17_100}()},
-\code{\link{yan17_1000}()},
-\code{\link{yan17_200}()},
-\code{\link{yan17_300}()},
-\code{\link{yan17_400}()},
-\code{\link{yan17_500}()},
-\code{\link{yan17_700}()},
-\code{\link{yan17_800}()},
-\code{\link{yan17_900}()},
-\code{\link{yan7_100}()},
-\code{\link{yan7_1000}()},
-\code{\link{yan7_200}()},
-\code{\link{yan7_300}()},
-\code{\link{yan7_400}()},
-\code{\link{yan7_500}()},
-\code{\link{yan7_600}()},
-\code{\link{yan7_700}()},
-\code{\link{yan7_800}()},
-\code{\link{yan7_900}()}
+Other cortical_atlases:
+\code{\link[=yan17_100]{yan17_100()}},
+\code{\link[=yan17_1000]{yan17_1000()}},
+\code{\link[=yan17_200]{yan17_200()}},
+\code{\link[=yan17_300]{yan17_300()}},
+\code{\link[=yan17_400]{yan17_400()}},
+\code{\link[=yan17_500]{yan17_500()}},
+\code{\link[=yan17_700]{yan17_700()}},
+\code{\link[=yan17_800]{yan17_800()}},
+\code{\link[=yan17_900]{yan17_900()}},
+\code{\link[=yan7_100]{yan7_100()}},
+\code{\link[=yan7_1000]{yan7_1000()}},
+\code{\link[=yan7_200]{yan7_200()}},
+\code{\link[=yan7_300]{yan7_300()}},
+\code{\link[=yan7_400]{yan7_400()}},
+\code{\link[=yan7_500]{yan7_500()}},
+\code{\link[=yan7_600]{yan7_600()}},
+\code{\link[=yan7_700]{yan7_700()}},
+\code{\link[=yan7_800]{yan7_800()}},
+\code{\link[=yan7_900]{yan7_900()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}

@@ -15,7 +15,6 @@
 #'   \doi{10.1016/j.neuroimage.2023.120010}
 #'
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' yan7_100()
