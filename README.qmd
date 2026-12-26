@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegYan)](https://ggseg.r-universe.dev/ggsegYan)
 <!-- badges: end -->
 
-Yan 2023 homotopic cortical parcellation atlases for the ggseg ecosystem.
+Yan 2023 homotopic cortical parcellation atlases for the ggsegverse.
 Includes 7-network and 17-network parcellations at resolutions from 100 to
 1000 parcels.
 

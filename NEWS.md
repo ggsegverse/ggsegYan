@@ -1,3 +1,7 @@
+# ggsegYan 2.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegYan 2.0.0
 
 * All `yan7_*` and `yan17_*` parcellations are rebuilt with the current
