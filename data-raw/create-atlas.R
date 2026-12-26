@@ -49,7 +49,7 @@ all_atlases <- list()
 for (net_key in names(networks)) {
   net_label <- networks[[net_key]]
   net_dir <- file.path(annot_dir, net_key)
-  net_num <- gsub("yeo", "", net_key)
+  net_num <- gsub("yeo", "", net_key, fixed = TRUE)
 
   for (res in parcels) {
     atlas_name <- sprintf("yan%s_%d", net_num, res)
@@ -58,11 +58,14 @@ for (net_key in names(networks)) {
       net_dir,
       sprintf(
         c("lh.%dParcels_%s.annot", "rh.%dParcels_%s.annot"),
-        res, net_label
+        res,
+        net_label
       )
     )
 
-    if (!all(file.exists(annot_files))) next
+    if (!all(file.exists(annot_files))) {
+      next
+    }
 
     atlas_raw <- create_cortical_from_annotation(
       input_annot = annot_files,
