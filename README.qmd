@@ -66,7 +66,7 @@ ggplot() +
     position = position_brain(hemi ~ view),
     show.legend = FALSE
   ) +
-  scale_fill_manual(values = yan7_400()$palette, na.value = "grey") +
+  scale_fill_manual(values = ggseg.formats::atlas_palette(yan7_400()), na.value = "grey") +
   theme_void()
 ```
 
@@ -81,7 +81,7 @@ ggplot() +
     position = position_brain(hemi ~ view),
     show.legend = FALSE
   ) +
-  scale_fill_manual(values = yan17_400()$palette, na.value = "grey") +
+  scale_fill_manual(values = ggseg.formats::atlas_palette(yan17_400()), na.value = "grey") +
   theme_void()
 ```
 
