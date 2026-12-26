@@ -56,6 +56,7 @@ pak::pak("ggsegverse/ggsegYan")
 ```{r}
 #| label: yan7-400
 library(ggseg)
+library(ggseg.formats)
 library(ggsegYan)
 plot(yan7_400())
 ```
