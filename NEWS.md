@@ -1,3 +1,9 @@
+# ggsegYan 2.0.2
+
+- `yan7_900` and `yan17_900` draw their right frontal-pole parcel again:
+  the rebuilt pipeline grows a parcel no 2D camera can see over its
+  neighbours for the projection, so both label sets are complete at 900
+
 # ggsegYan 2.0.1
 
 - The package describes itself as part of the ggsegverse
