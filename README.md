@@ -1,85 +1,78 @@
 
-<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+<!-- README.md is generated from README.qmd. Please edit that file -->
 
 # ggsegYan
 
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegYan/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegYan/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegYan)](https://ggsegverse.r-universe.dev/ggsegYan)
+[![r-universe](https://ggseg.r-universe.dev/badges/ggsegYan.png)](https://ggseg.r-universe.dev/ggsegYan)
 <!-- badges: end -->
 
-Yan 2023 Homotopic Cortical Parcellation Atlases for the ggsegverse
-Ecosystem.
+Yan 2023 homotopic cortical parcellation atlases for the ggsegverse.
+Includes 7-network and 17-network parcellations at resolutions from 100
+to 1000 parcels.
 
 ## Installation
 
-``` r
-# From r-universe
-install.packages("ggsegYan", repos = "https://ggsegverse.r-universe.dev")
+We recommend installing the ggseg-atlases through the ggseg
+[r-universe](https://ggseg.r-universe.dev/ui#builds):
 
-# From GitHub
-# install.packages("remotes")
-remotes::install_github("ggsegverse/ggsegYan")
+``` r
+options(repos = c(
+  ggseg = "https://ggseg.r-universe.dev",
+  CRAN = "https://cloud.r-project.org"
+))
+
+install.packages("ggsegYan")
 ```
 
-## Atlases
-
-Homotopic cortical parcellations at 100–1000 parcels with Yeo 7-network
-and 17-network labels (Yan et al., 2023).
-
-### Available variants
-
-| Parcels | 7 Networks    | 17 Networks    |
-|--------:|:--------------|:---------------|
-|     100 | `yan7_100()`  | `yan17_100()`  |
-|     200 | `yan7_200()`  | `yan17_200()`  |
-|     300 | `yan7_300()`  | `yan17_300()`  |
-|     400 | `yan7_400()`  | `yan17_400()`  |
-|     500 | `yan7_500()`  | `yan17_500()`  |
-|     600 | `yan7_600()`  | `yan17_600()`  |
-|     700 | `yan7_700()`  | `yan17_700()`  |
-|     800 | `yan7_800()`  | `yan17_800()`  |
-|     900 | `yan7_900()`  | `yan17_900()`  |
-|    1000 | `yan7_1000()` | `yan17_1000()` |
-
-### yan7_100
+You can install this package from [GitHub](https://github.com/) with:
 
 ``` r
+# install.packages("pak")
+pak::pak("ggsegverse/ggsegYan")
+```
+
+## Yan 7-network (400 parcels)
+
+``` r
+library(ggseg)
 library(ggsegYan)
-plot(yan7_100())
+library(ggplot2)
+
+ggplot() +
+  geom_brain(
+    atlas = yan7_400(),
+    mapping = aes(fill = label),
+    position = position_brain(hemi ~ view),
+    show.legend = FALSE
+  ) +
+  scale_fill_manual(values = ggseg.formats::atlas_palette(yan7_400()), na.value = "grey") +
+  theme_void()
 ```
 
-<img src="man/figures/README-yan7_100-1.png" alt="" width="100%" />
+<img src="man/figures/README-yan7-400-1.png" style="width:100.0%" />
 
-### yan7_1000
+## Yan 17-network (400 parcels)
 
 ``` r
-plot(yan7_1000())
+ggplot() +
+  geom_brain(
+    atlas = yan17_400(),
+    mapping = aes(fill = label),
+    position = position_brain(hemi ~ view),
+    show.legend = FALSE
+  ) +
+  scale_fill_manual(values = ggseg.formats::atlas_palette(yan17_400()), na.value = "grey") +
+  theme_void()
 ```
 
-<img src="man/figures/README-yan7_1000-1.png" alt="" width="100%" />
+<img src="man/figures/README-yan17-400-1.png" style="width:100.0%" />
 
-### yan17_100
+## Data source
 
-``` r
-plot(yan17_100())
-```
-
-<img src="man/figures/README-yan17_100-1.png" alt="" width="100%" />
-
-### yan17_1000
-
-``` r
-plot(yan17_1000())
-```
-
-<img src="man/figures/README-yan17_1000-1.png" alt="" width="100%" />
-\## Data source
-
-[ThomasYeoLab/CBIG](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Yan2023_homotopic/parcellations/FreeSurfer/fsaverage5/label)
-(fsaverage5).
-
-- **Reference**: Yan et al. (2023)
-  [doi:10.1016/j.neuroimage.2023.120010](https://doi.org/10.1016/j.neuroimage.2023.120010)
-- **Date obtained**: 2026-03-28
+Yan X, Kong R, Xue A, et al. (2023). Homotopic local-global parcellation
+of the human cerebral cortex from resting-state functional connectivity.
+*NeuroImage*, 273, 120010.
