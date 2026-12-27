@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegYan/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegYan/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegYan.png)](https://ggseg.r-universe.dev/ggsegYan)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegYan.png)](https://ggsegverse.r-universe.dev/ggsegYan)
 <!-- badges: end -->
 
 Yan 2023 homotopic cortical parcellation atlases for the ggsegverse.
@@ -17,11 +17,11 @@ to 1000 parcels.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
