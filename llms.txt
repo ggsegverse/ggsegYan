@@ -32,18 +32,9 @@ pak::pak("ggsegverse/ggsegYan")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegYan)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = yan7_400(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  scale_fill_manual(values = ggseg.formats::atlas_palette(yan7_400()), na.value = "grey") +
-  theme_void()
+plot(yan7_400())
 ```
 
 ![](reference/figures/README-yan7-400-1.png)
@@ -52,15 +43,7 @@ ggplot() +
 
 ``` r
 
-ggplot() +
-  geom_brain(
-    atlas = yan17_400(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  scale_fill_manual(values = ggseg.formats::atlas_palette(yan17_400()), na.value = "grey") +
-  theme_void()
+plot(yan17_400())
 ```
 
 ![](reference/figures/README-yan17-400-1.png)
