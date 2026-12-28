@@ -1,3 +1,7 @@
+# ggsegYan 2.0.3
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegYan 2.0.2
 
 - `yan7_900` and `yan17_900` draw their right frontal-pole parcel again:
