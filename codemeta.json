@@ -4,6 +4,7 @@
   "identifier": "ggsegYan",
   "description": "Yan 2023 homotopic brain parcellation for the 'ggseg' ecosystem. Provides 'ggseg_atlas' objects with 2D polygon geometry and 3D vertex indices. Includes 7-network and 17-network variants at resolutions from 100 to 1000 parcels.",
   "name": "ggsegYan: Yan 2023 Homotopic Atlas for the 'ggseg' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegYan/",
   "codeRepository": "https://github.com/ggsegverse/ggsegYan",
   "issueTracker": "https://github.com/ggsegverse/ggsegYan/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -126,7 +127,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "3865.201KB",
+  "fileSize": "3978.778KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegYan/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegYan/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegYan/actions/workflows/R-CMD-check.yaml"
