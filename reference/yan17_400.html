@@ -5,7 +5,7 @@ Contains both 2D polygon geometry for ggseg::geom_brain() and
 3D vertex indices for ggseg3d::ggseg3d()."><meta property="og:description" content="Brain atlas for the Yan et al. (2023) homotopic cortical parcellation
 with 400 parcels aligned to 17 resting-state networks (Yeo et al., 2011).
 Contains both 2D polygon geometry for ggseg::geom_brain() and
-3D vertex indices for ggseg3d::ggseg3d()."></head><body>
+3D vertex indices for ggseg3d::ggseg3d()."><meta property="og:image" content="https://ggsegverse.github.io/ggsegYan/logo.png"><meta property="og:image:alt" content="The package's ggsegverse hex logo"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
@@ -15,7 +15,7 @@ Contains both 2D polygon geometry for ggseg::geom_brain() and
 
     <a class="navbar-brand me-2" href="../index.html">ggsegYan</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2.0.2</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2.0.3</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -120,35 +120,35 @@ of the human cerebral cortex from resting-state functional connectivity."
 <span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">──</span> <span style="font-weight: bold;">yan17_400 ggseg atlas</span> <span style="color: #00BBBB;">───────────────────────────────────────────────────────</span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Type: cortical</span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Regions:</span> 400</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Regions:</span> 234</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Hemispheres:</span> left, right</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Views:</span> inferior, lateral, medial, superior</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Palette:</span> <span style="color: #00BB00;">✔</span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-weight: bold;">Rendering:</span> <span style="color: #00BB00;">✔</span> ggseg</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BB00;">✔</span> ggseg3d (vertices)</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> ────────────────────────────────────────────────────────────────────────────────</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    hemi                       region                           label</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1  left  17networks lh temppar ipl 1  lh_17networks_LH_TempPar_IPL_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2  left   17networks lh temppar st 1   lh_17networks_LH_TempPar_ST_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3  left   17networks lh temppar st 2   lh_17networks_LH_TempPar_ST_2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4  left 17networks lh temppar temp 1 lh_17networks_LH_TempPar_Temp_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5  left 17networks lh temppar temp 2 lh_17networks_LH_TempPar_Temp_2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6  left   17networks lh defaultc ipl   lh_17networks_LH_DefaultC_IPL</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7  left 17networks lh defaultc phc 1 lh_17networks_LH_DefaultC_PHC_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8  left 17networks lh defaultc phc 2 lh_17networks_LH_DefaultC_PHC_2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9  left 17networks lh defaultc phc 3 lh_17networks_LH_DefaultC_PHC_3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10 left   17networks lh defaultc rsc   lh_17networks_LH_DefaultC_RSC</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>    hemi         region                           label</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1  left  temppar ipl 1  lh_17networks_LH_TempPar_IPL_1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2  left   temppar st 1   lh_17networks_LH_TempPar_ST_1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3  left   temppar st 2   lh_17networks_LH_TempPar_ST_2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4  left temppar temp 1 lh_17networks_LH_TempPar_Temp_1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5  left temppar temp 2 lh_17networks_LH_TempPar_Temp_2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6  left   defaultc ipl   lh_17networks_LH_DefaultC_IPL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7  left defaultc phc 1 lh_17networks_LH_DefaultC_PHC_1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  left defaultc phc 2 lh_17networks_LH_DefaultC_PHC_2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9  left defaultc phc 3 lh_17networks_LH_DefaultC_PHC_3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10 left   defaultc rsc   lh_17networks_LH_DefaultC_RSC</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>                         display</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1   17networks_LH_TempPar_IPL_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2    17networks_LH_TempPar_ST_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3    17networks_LH_TempPar_ST_2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4  17networks_LH_TempPar_Temp_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5  17networks_LH_TempPar_Temp_2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6    17networks_LH_DefaultC_IPL</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7  17networks_LH_DefaultC_PHC_1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8  17networks_LH_DefaultC_PHC_2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9  17networks_LH_DefaultC_PHC_3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10   17networks_LH_DefaultC_RSC</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1   17networks LH TempPar IPL 1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2    17networks LH TempPar ST 1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3    17networks LH TempPar ST 2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4  17networks LH TempPar Temp 1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5  17networks LH TempPar Temp 2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6    17networks LH DefaultC IPL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7  17networks LH DefaultC PHC 1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  17networks LH DefaultC PHC 2</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9  17networks LH DefaultC PHC 3</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10   17networks LH DefaultC RSC</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="font-style: italic;">... with 390 more rows</span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu">yan17_400</span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></span>
 <span class="r-plt img"><img src="yan17_400-1.png" alt="" width="700" height="433"></span>
