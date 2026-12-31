@@ -14,13 +14,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegYan/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Pineiro D (2026). *ggsegYan: Yan 2023 Homotopic Atlas
-for the 'ggseg' Ecosystem*. R package version 2.0.3,
+for the 'ggseg' Ecosystem*. R package version 2.0.4,
 <https://ggsegverse.github.io/ggsegYan/>.
 
     @Manual{,
       title = {ggsegYan: Yan 2023 Homotopic Atlas for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Pineiro},
       year = {2026},
-      note = {R package version 2.0.3},
+      note = {R package version 2.0.4},
       url = {https://ggsegverse.github.io/ggsegYan/},
     }

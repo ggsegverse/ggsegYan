@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegYan 2.0.4
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegYan 2.0.3
 
 - `region` drops the tokens that name no structure – a hemisphere left
