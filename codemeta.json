@@ -8,7 +8,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegYan",
   "issueTracker": "https://github.com/ggsegverse/ggsegYan/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -127,7 +127,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "3974.798KB",
+  "fileSize": "4255.198KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegYan/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegYan/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegYan/actions/workflows/R-CMD-check.yaml"
